@@ -1,0 +1,110 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fafbfc;
+    color: #1a2421;
+    margin: 0;
+    padding: 0;
+    line-height: 1.8;
+}
+
+
+.altay-header {
+    background-color: #1a2421; 
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 12px solid #409065; 
+}
+
+.altay-header h1 {
+    font-size: 44px;
+    color: #ffffff;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+.header-subtitle {
+    font-size: 18px;
+    color: #a4f2d4;
+    margin-top: 12px;
+    font-weight: 300;
+}
+
+
+.altay-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.intro-text {
+    font-size: 20px;
+    text-align: center;
+    max-width: 850px;
+    margin: 40px auto 60px auto;
+    color: #4a5954;
+    font-weight: 300;
+}
+
+
+.checklist-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto 60px auto;
+}
+
+
+.checklist-card {
+    background-color: #ffffff;
+    border: 1px solid #e2ede9;
+    border-radius: 0px; 
+    padding: 0 0 30px 0;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(26, 36, 33, 0.04);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+
+.card-image-wrapper {
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+    margin-bottom: 25px;
+    border-bottom: 4px solid #3d8e63; 
+}
+
+.card-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0px;
+    transition: transform 0.5s;
+}
+
+
+.checklist-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(27, 61, 43, 0.15);
+    border-color: #4b9d71;
+}
+
+.checklist-card:hover .card-image-wrapper img {
+    transform: scale(1.05);
+}
+
+
+.checklist-card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 22px;
+    color: #1a2421;
+    font-weight: 700;
+    padding: 0 20px;
+}
+
+

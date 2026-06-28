@@ -1,0 +1,138 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fafbfc;
+    color: #1a2421;
+    margin: 0;
+    padding: 0;
+    line-height: 1.8;
+}
+
+.altay-header {
+    background-color: #1a2421; 
+    padding: 40px 20px; 
+    text-align: center;
+    border-bottom: 12px solid #2a9d8f; 
+}
+
+.altay-header h1 {
+    font-size: 64px;
+    color: #ffffff;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-weight: 800;
+}
+
+.header-subtitle {
+    font-size: 20px;
+    color: #a3b8b0;
+    margin-top: 15px;
+    font-weight: 300;
+}
+
+.altay-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.intro-text {
+    font-size: 22px;
+    text-align: center;
+    max-width: 850px;
+    margin: 40px auto 80px auto;
+    color: #4a5954;
+    font-weight: 300;
+}
+
+.altay-section {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    margin-bottom: 100px;
+}
+
+
+.altay-section.reverse {
+    flex-direction: row-reverse;
+}
+
+
+.section-text {
+    flex: 1;
+    position: relative;
+}
+
+
+
+.section-text h3 {
+    font-size: 28px;
+    color: #1a2421;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.section-text ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.section-text li {
+    font-size: 17px;
+    margin-bottom: 15px;
+    color: #3d4f49;
+}
+
+
+.section-image {
+    flex: 1;
+}
+
+.section-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 15px 35px rgba(26, 36, 33, 0.08);
+    transition: transform 0.4s;
+}
+
+.section-image img:hover {
+    transform: scale(1.02); 
+
+
+.full-width-gallery {
+    margin-top: 80px;
+    text-align: center;
+    position: relative;
+}
+
+.full-width-gallery img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.gallery-caption {
+    margin-top: 15px;
+    font-size: 16px;
+    color: #53675c;
+    font-style: italic;
+}
+}
+.card-button.light-blue-btn {
+    display: inline-block; 
+    background-color: #2a9d8f;
+    border: 1px solid #2a9d8f;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 35px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 0px; 
+    margin-top: 25px; 
+    transition: background-color 0.3s, border-color 0.3s;
+}
